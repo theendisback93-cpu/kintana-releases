@@ -1,13 +1,15 @@
 {
-  "version": "1.5.4",
-  "notes": "Une version pour la fiabilité. Kintana retient les sources qui n'ont pas marché et celle qui a marché ; si l'appli s'arrête deux fois de suite au démarrage, les réglages « à l'essai » sont coupés ; le rapport de diagnostic garde un journal des erreurs et se récupère sur le téléphone par QR code. Images à la bonne taille et navigation plus légère sur la TV. Le lecteur n'est pas touché.",
+  "version": "1.6.0",
+  "notes": "Les catalogues des plateformes : avec une clé TMDB, l'accueil montre les logos de tes plateformes (Netflix, Prime Video, Disney+…), leur Top 10 et leurs nouveautés, et un logo ouvre la page de la plateforme. Le bandeau affiche le logo du titre en français. Sur PC, Kintana se met maintenant à jour tout seul. Le lecteur n'est pas touché.",
   "tv": {
-    "url": "https://github.com/theendisback93-cpu/kintana-releases/releases/download/v1.5.4/Kintana-TV.apk",
-    "sha256": "1476daaf8cccbe1aee0e628e7d305c2e23969e69522659829e12e498f467d0a5",
-    "size": 12671069
+    "url": "https://github.com/theendisback93-cpu/kintana-releases/releases/download/v1.6.0/Kintana-TV.apk",
+    "sha256": "a2c912c8c866de715e1c25a35e609ef264ef2118848658eee3da1a61d1879c34",
+    "size": 12679261
   },
   "pc": {
-    "url": "https://github.com/theendisback93-cpu/kintana-releases/releases/download/v1.5.4/Kintana-Windows.zip",
-    "page": "https://github.com/theendisback93-cpu/kintana-releases/releases/latest"
+    "url": "https://github.com/theendisback93-cpu/kintana-releases/releases/download/v1.6.0/Kintana-Windows.zip",
+    "page": "https://github.com/theendisback93-cpu/kintana-releases/releases/latest",
+    "sha256": "40508ca1f3d6a9249e690a2d75e90838622425d5077b77703fc84e7555ba1e38",
+    "size": 22719013
   }
 }
